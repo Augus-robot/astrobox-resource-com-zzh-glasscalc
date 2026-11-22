@@ -3,12 +3,12 @@
     "id": "com.zzh.glasscalc",
     "restype": "quick_app",
     "name": "流沙计算器",
-    "description": "这是一款专为小米手环9 Pro开发的多功能计算器快应用，兼顾基础计算与函数图像绘制，抬手即可使用。\n支持常规四则运算、开根号等常用数学计算，满足日常算账、学习验算需求；特色函数图像功能，可以直接在手环屏幕上查看函数曲线，方便学生随时随地观察函数变化。\n界面适配手环小尺寸屏幕，布局简洁清晰，操作逻辑简单顺手，轻量化设计，运行流畅，不会过度占用手环资源。\n不用掏出手机，在手腕上就能快速完成计算、查看函数图像，适合学生课后练习、日常快速演算，是随身的便携数学小工具。",
+    "description": "这是一款专为小米手环9 Pro开发的多功能计算器快应用，兼顾基础计算与函数图像绘制，抬手即可使用。\n支持常规四则运算、开根号等常用数学计算，满足日常算账、学习验算需求；特色函数图像功能，可以直接在手环屏幕上查看函数曲线，方便学生随时随地观察函数变化。\n界面适配手环小尺寸屏幕，布局简洁清晰，操作逻辑简单顺手，轻量化设计，运行流畅，不会过度占用手环资源。\n不用掏出手机，在手腕上就能快速完成计算、查看函数图像，适合学生课后练习、日常快速演算，是随身的便携数学小工具。\n##特别感谢@Benjamin提供的建议，本应用目前还不完善，如有追求更好体验推荐下载“矩阵计算器”",
     "preview": [
       "media/上架封面_3x2_1920x1280.png",
-      "media/preview_about.png",
-      "media/preview_all.png",
-      "media/preview_both.png"
+      "media/01_计算_主界面.png",
+      "media/04_函数图像.png",
+      "media/preview_about.png"
     ],
     "icon": "media/上架图标_1x1_1024.png",
     "cover": "media/上架封面_3x2_1920x1280.png",
@@ -22,14 +22,26 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1.9.0",
-      "file_name": "downloads/n67_com.zzh.glasscalc.release.1.9.0.rpk",
-      "versionCode": 11
+      "version": "2.0.0",
+      "file_name": "downloads/n67_com.zzh.glasscalc.release.2.0.0.rpk",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.9.0",
+          "content": "- 汇总 1.0.0 至 1.10.0 的全部功能，作为正式上架版本发布\n- 支持四则运算、百分号、开根号与连续运算\n- 内置函数图像页，支持一次函数、二次函数与反比例函数\n- 全应用按钮点击震动反馈\n- 函数图像采用像素点绘制，兼容未实现 Canvas 的设备"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.9.0",
-      "file_name": "downloads/n67_com.zzh.glasscalc.release.1.9.0.rpk",
-      "versionCode": 11
+      "version": "2.0.0",
+      "file_name": "downloads/n67_com.zzh.glasscalc.release.2.0.0.rpk",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "- 汇总 1.0.0 至 1.10.0 的全部功能，作为正式上架版本发布\n- 支持四则运算、百分号、开根号与连续运算\n- 内置函数图像页，支持一次函数、二次函数与反比例函数\n- 全应用按钮点击震动反馈\n- 函数图像采用像素点绘制，兼容未实现 Canvas 的设备"
+        }
+      ]
     }
   },
   "ext": {}
