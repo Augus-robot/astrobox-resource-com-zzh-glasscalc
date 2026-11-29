@@ -24,69 +24,6 @@
   },
   "links": [],
   "downloads": {
-    "xmb10p": {
-      "version": "2.1.0",
-      "file_name": "downloads/n67_com.zzh.glasscalc.release.2.1.0.rpk",
-      "versionCode": 14,
-      "updatelogs": [
-        {
-          "version": "2.1.0",
-          "content": "2.1.0\n应用更名为「峥筝计算器」\n顶部胶囊与底部蓝色主按钮不再被屏幕圆角裁切\n结果数字按长度自动缩放，超长数字完整显示，不再只显示开头几位\n修复 f(x) 入口压住卡片圆角、函数页步长按钮与类型标签重叠的问题"
-        },
-        {
-          "version": "1.9.0",
-          "content": "- 汇总 1.0.0 至 1.10.0 的全部功能，作为正式上架版本发布\n- 支持四则运算、百分号、开根号与连续运算\n- 内置函数图像页，支持一次函数、二次函数与反比例函数\n- 全应用按钮点击震动反馈\n- 函数图像采用像素点绘制，兼容未实现 Canvas 的设备"
-        }
-      ]
-    },
-    "xmb9p": {
-      "version": "2.1.0",
-      "file_name": "downloads/n67_com.zzh.glasscalc.release.2.1.0.rpk",
-      "versionCode": 14,
-      "updatelogs": [
-        {
-          "version": "2.1.0",
-          "content": "2.1.0\n应用更名为「峥筝计算器」\n顶部胶囊与底部蓝色主按钮不再被屏幕圆角裁切\n结果数字按长度自动缩放，超长数字完整显示，不再只显示开头几位\n修复 f(x) 入口压住卡片圆角、函数页步长按钮与类型标签重叠的问题"
-        },
-        {
-          "version": "2.0.0",
-          "content": "- 汇总 1.0.0 至 1.10.0 的全部功能，作为正式上架版本发布\n- 支持四则运算、百分号、开根号与连续运算\n- 内置函数图像页，支持一次函数、二次函数与反比例函数\n- 全应用按钮点击震动反馈\n- 函数图像采用像素点绘制，兼容未实现 Canvas 的设备"
-        }
-      ]
-    },
-    "xmb11": {
-      "version": "2.1.0",
-      "file_name": "downloads/xmb10_com.zzh.glasscalc.release.2.1.0.rpk",
-      "versionCode": 14,
-      "updatelogs": [
-        {
-          "version": "2.1.0",
-          "content": "2.1.0\n应用更名为「峥筝计算器」\n适配小米手环 10/11/9 \n顶部胶囊与底部蓝色主按钮不再被屏幕圆角裁切\n结果数字按长度自动缩放，超长数字完整显示，不再只显示开头几位\n界面改为无源流沙手环10版本：上下各一个主按钮（顶部进入/返回，底部等号/退出/重置）\n关于页新增底部一键退出按钮\n修复 f(x) 入口压住卡片圆角、函数页步长按钮与类型标签重叠的问题"
-        }
-      ]
-    },
-    "xmb11nfc": {
-      "version": "2.1.0",
-      "file_name": "downloads/xmb10_com.zzh.glasscalc.release.2.1.0.rpk",
-      "versionCode": 14,
-      "updatelogs": [
-        {
-          "version": "2.1.0",
-          "content": "2.1.0\n应用更名为「峥筝计算器」\n适配小米手环 10/11/9 \n顶部胶囊与底部蓝色主按钮不再被屏幕圆角裁切\n结果数字按长度自动缩放，超长数字完整显示，不再只显示开头几位\n界面改为无源流沙手环10版本：上下各一个主按钮（顶部进入/返回，底部等号/退出/重置）\n关于页新增底部一键退出按钮\n修复 f(x) 入口压住卡片圆角、函数页步长按钮与类型标签重叠的问题"
-        }
-      ]
-    },
-    "xmb9": {
-      "version": "2.1.0",
-      "file_name": "downloads/xmb10_com.zzh.glasscalc.release.2.1.0.rpk",
-      "versionCode": 14,
-      "updatelogs": [
-        {
-          "version": "2.1.0",
-          "content": "2.1.0\n应用更名为「峥筝计算器」\n适配小米手环 10/11/9 \n顶部胶囊与底部蓝色主按钮不再被屏幕圆角裁切\n结果数字按长度自动缩放，超长数字完整显示，不再只显示开头几位\n界面改为无源流沙手环10版本：上下各一个主按钮（顶部进入/返回，底部等号/退出/重置）\n关于页新增底部一键退出按钮\n修复 f(x) 入口压住卡片圆角、函数页步长按钮与类型标签重叠的问题"
-        }
-      ]
-    },
     "xmb10": {
       "version": "2.1.0",
       "file_name": "downloads/xmb10_com.zzh.glasscalc.release.2.1.0.rpk",
@@ -101,6 +38,43 @@
     "xmb10nfc": {
       "version": "2.1.0",
       "file_name": "downloads/xmb10_com.zzh.glasscalc.release.2.1.0.rpk",
+      "versionCode": 14,
+      "updatelogs": [
+        {
+          "version": "2.1.0",
+          "content": "2.1.0\n应用更名为「峥筝计算器」\n适配小米手环 10/11/9 \n顶部胶囊与底部蓝色主按钮不再被屏幕圆角裁切\n结果数字按长度自动缩放，超长数字完整显示，不再只显示开头几位\n界面改为无源流沙手环10版本：上下各一个主按钮（顶部进入/返回，底部等号/退出/重置）\n关于页新增底部一键退出按钮\n修复 f(x) 入口压住卡片圆角、函数页步长按钮与类型标签重叠的问题"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "2.1.0",
+      "file_name": "downloads/n67_com.zzh.glasscalc.release.2.1.0.rpk",
+      "versionCode": 14,
+      "updatelogs": [
+        {
+          "version": "2.1.0",
+          "content": "2.1.0\n应用更名为「峥筝计算器」\n适配小米手环 10/11/9 \n顶部胶囊与底部蓝色主按钮不再被屏幕圆角裁切\n结果数字按长度自动缩放，超长数字完整显示，不再只显示开头几位\n界面改为无源流沙手环10版本：上下各一个主按钮（顶部进入/返回，底部等号/退出/重置）\n关于页新增底部一键退出按钮\n修复 f(x) 入口压住卡片圆角、函数页步长按钮与类型标签重叠的问题"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "2.1.0",
+      "file_name": "downloads/xmb10_com.zzh.glasscalc.release.2.1.0.rpk",
+      "versionCode": 14
+    },
+    "xmb11nfc": {
+      "version": "2.1.0",
+      "file_name": "downloads/xmb10_com.zzh.glasscalc.release.2.1.0.rpk",
+      "versionCode": 14
+    },
+    "xmb9": {
+      "version": "2.1.0",
+      "file_name": "downloads/xmb10_com.zzh.glasscalc.release.2.1.0.rpk",
+      "versionCode": 14
+    },
+    "xmb9p": {
+      "version": "2.1.0",
+      "file_name": "downloads/n67_com.zzh.glasscalc.release.2.1.0.rpk",
       "versionCode": 14,
       "updatelogs": [
         {
